@@ -4,9 +4,10 @@ Cómo se ha organizado el trabajo, qué flujo se ha seguido con Git y qué se ha
 
 ## Del diseño al código
 
-1. **Referencia inicial** generada con IA (Google Stitch), para explorar la estructura y el estilo.
-2. **Diseño final en [Figma](https://www.figma.com/design/uWlhx5mhzDOsoaN3hQbVDj/Miel-chende)**, con versiones de escritorio y móvil, adaptado al negocio real. Por ejemplo, el panel de referencia mostraba ingresos y ventas de una tienda online, y se rediseñó para gestionar solicitudes.
-3. **Implementación en Vue**, trasladando los colores y las fuentes del diseño a variables de tema de Tailwind.
+1. **Primera exploración con Google Stitch**, que se descartó.
+2. **Referencia visual generada con Lovable**, para definir la estructura de las páginas y el estilo.
+3. **Diseño final en [Figma](https://www.figma.com/design/uWlhx5mhzDOsoaN3hQbVDj/Miel-chende)**, con versiones de escritorio y móvil, adaptado al negocio real. Las referencias generadas con IA planteaban la web como una tienda online, y el diseño se ajustó al modelo de solicitudes de pedido.
+4. **Implementación en Vue**, trasladando los colores y las fuentes del diseño a variables de tema de Tailwind.
 
 ## Organización en Jira
 
