@@ -8,17 +8,18 @@ El [README](https://github.com/gmp395/mielchende-frontend#readme) explica qué e
 
 | Página | Qué encontrarás |
 |---|---|
-| [Guía del panel de administración](Guía-del-panel-de-administración) | Cómo gestionar las solicitudes, el catálogo y los artículos de Actualidad, paso a paso |
-| [Proceso de desarrollo](Proceso-de-desarrollo) | Organización del trabajo, flujo con Git, estrategia de testing y lecciones aprendidas |
+| [Guía del panel de administración](Guía-del-panel-de-administración) | Cómo gestionar las solicitudes, el catálogo, los artículos de Actualidad y los mensajes de contacto, paso a paso |
+| [Proceso de desarrollo](Proceso-de-desarrollo) | Organización del trabajo, flujo con Git, estrategia de testing, cambios tras la revisión y lecciones aprendidas |
 
 ## El proyecto en cifras
 
 | | |
 |---|---|
 | Tecnologías | Vue 3 · Pinia · Vue Router · Tailwind CSS |
-| Páginas públicas | Inicio, catálogo, ficha de producto, recursos apícolas, Actualidad, contacto y páginas legales |
+| Páginas públicas | Inicio, catálogo, ficha de producto, recursos apícolas, Actualidad, contacto con formulario y páginas legales |
 | Áreas privadas | Mis solicitudes (clientes) y panel de administración |
-| Tests | 158 de Vitest y un recorrido completo con Playwright |
+| Formularios públicos | Contacto y registro, protegidos con captcha (Cloudflare Turnstile) |
+| Tests | 212 de Vitest (96 % de cobertura de sentencias) y un recorrido completo con Playwright |
 
 ## Enlaces
 
