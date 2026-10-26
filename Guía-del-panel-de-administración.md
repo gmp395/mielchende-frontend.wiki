@@ -1,11 +1,11 @@
 # Guía del panel de administración
 
-Esta guía explica cómo gestionar la web en el día a día: atender las solicitudes de los clientes, mantener el catálogo y publicar noticias en Actualidad.
+Esta guía explica cómo gestionar la web en el día a día: atender las solicitudes de los clientes, mantener el catálogo, publicar noticias en Actualidad y leer los mensajes de contacto.
 
 ## Acceso
 
 1. Pulsa **Acceder** en la cabecera e inicia sesión con la cuenta de administrador.
-2. Entra en el **Panel de administración**. Tiene tres pestañas: **Solicitudes**, **Productos** y **Contenidos**.
+2. Entra en el **Panel de administración**. Tiene cuatro pestañas: **Solicitudes**, **Productos**, **Contenidos** y **Mensajes**.
 
 El panel solo está disponible para la cuenta de administrador. Si un cliente intenta entrar, la web lo devuelve al inicio, y el servidor rechaza igualmente cualquier acción que no le corresponda.
 
@@ -85,6 +85,20 @@ En **Contenidos** se escriben las noticias de la página **Actualidad**: ferias,
 Todo artículo nace como **Borrador** y solo es visible en el panel. Para que aparezca en Actualidad, pulsa **Publicar**.
 
 Para retirarlo de la web, pulsa **Despublicar**: vuelve a ser un borrador y deja de verse, pero **no se pierde**. Por eso no existe la opción de borrar artículos.
+
+### Cómo se ve en la web
+
+Actualidad se lee como un periódico: el artículo seleccionado aparece en grande y el resto, en una columna lateral (debajo, en el móvil). Cada artículo tiene su propio enlace, así que se puede compartir una noticia concreta.
+
+## Mensajes
+
+En **Mensajes** llegan los mensajes que los visitantes envían desde el formulario de **Contacto**. La web no publica ningún correo electrónico, para que no se recoja y se use para enviar spam, así que el formulario es el canal de contacto de la web, junto con las redes sociales.
+
+- Los mensajes aparecen del más reciente al más antiguo, con el nombre de quien escribe, la fecha y el texto.
+- Para contestar, pulsa **Responder a ...**: se abre tu programa de correo con la dirección de esa persona.
+- El formulario está protegido con un **captcha**, que frena los mensajes enviados por bots.
+
+Por ahora los mensajes son de **solo lectura**: no se pueden marcar como leídos ni borrar. Está previsto como mejora futura.
 
 ---
 
